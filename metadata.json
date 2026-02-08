@@ -1,0 +1,8 @@
+{
+  "name": "LEO AI Voice Assistant",
+  "description": "Leading Electronic Observer (LEO). A high-performance AI assistant developed by Aid-Tech Labs (Christopher/Noble Chris) featuring persistent memory and real-time interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
